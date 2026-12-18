@@ -1,0 +1,1020 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f3eb"><title>Family Playground</title><style>
+:root{--bg:#f7f3eb;--paper:#fffdf9;--ink:#263b37;--muted:#5e6c65;--green:#275d50;--line:#dedfd5;--accent:#eacb9b;--shadow:0 5px 18px #223a2d0b}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #be8145;outline-offset:3px}a{color:var(--green)}.wrap{max-width:1120px;margin:auto;padding:0 22px}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:18px 0}.brand{font-size:.76rem;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.top nav{display:flex;gap:8px;flex-wrap:wrap}.linkbtn,.btn{border:1px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);padding:10px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:7px;font-weight:650;min-height:44px}.btn:hover,.linkbtn:hover{border-color:var(--green)}.primary{background:var(--green);color:white;border-color:var(--green)}.primary:hover{background:#174538}.hero{background:#294f43;color:#fff9e9;border-radius:26px;overflow:hidden;padding:34px 30px;position:relative;isolation:isolate}.hero:after{content:"";position:absolute;border:1px solid #ffffff24;border-radius:50%;width:280px;height:280px;right:-60px;top:-80px;box-shadow:0 0 0 24px #ffffff0c,0 0 0 50px #ffffff08;z-index:-1}.eyebrow{font-size:.75rem;text-transform:uppercase;letter-spacing:.15em;font-weight:750;color:#e8d2a9}.hero h1{font-family:Georgia,serif;font-size:clamp(2.5rem,7vw,4.4rem);line-height:1.02;letter-spacing:-.04em;font-weight:500;margin:10px 0}.hero p{max-width:610px;margin:12px 0 22px;color:#f6eedc}.hero .btn{background:#f9e4b9;border-color:#f9e4b9;color:#263b37}.hero .secondary{background:transparent;color:#fff9e9;border-color:#b1c8b9}.actions{display:flex;gap:10px;flex-wrap:wrap}.section{margin:30px 0}.section h2{font-family:Georgia,serif;letter-spacing:-.02em;font-weight:500;font-size:1.9rem;line-height:1.2;margin:0 0 5px}.sub{margin:0 0 16px;color:var(--muted)}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.category{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;padding:17px;background:var(--paper);border:1px solid var(--line);border-radius:16px;min-height:135px;color:var(--ink);box-shadow:var(--shadow)}.category:hover,.category[aria-pressed=true]{border:2px solid var(--green);padding:16px}.category[aria-pressed=true]{background:#e5efe6}.emoji{display:flex;width:38px;height:38px;border-radius:11px;align-items:center;justify-content:center;font-size:1.25rem;background:#e3ebdf;color:#275d50;margin-bottom:4px}.coral{background:#f5dfd1}.rose{background:#f2dce1}.blue{background:#dbe7ee}.amber{background:#f5e7c5}.purple{background:#e9e0ed}.category strong{font-size:1.05rem}.category small{font-size:.88rem;color:var(--muted)}.panel{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.needgrid{display:flex;flex-wrap:wrap;gap:8px}.need{border:1px solid var(--line);border-radius:30px;padding:10px 15px;background:#fff;color:var(--ink);text-align:left}.need:hover,.need[aria-pressed=true]{background:#dce9df;border-color:#548375}.filtergrid{display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px}.field{display:flex;flex-direction:column;gap:4px;font-weight:650;font-size:.86rem;color:var(--muted)}input[type=search],select{width:100%;min-height:44px;padding:10px;border:1px solid #c9cec4;border-radius:10px;background:white;color:var(--ink)}details{margin-top:13px}summary{cursor:pointer;font-weight:700;padding:7px 0}.checks{display:flex;flex-wrap:wrap;gap:8px 18px;margin:8px 0}.checks label{display:flex;gap:7px;align-items:center;min-height:40px;font-size:.95rem}.checks input{accent-color:var(--green);width:19px;height:19px}.note{font-size:.88rem;color:var(--muted);margin:8px 0}.filterbottom{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-top:12px}.resultshead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin:25px 0 12px}.resultshead h2{margin:0}.results{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.activity{padding:20px;border:1px solid var(--line);border-radius:17px;background:var(--paper);box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0;break-inside:avoid}.activity h3{font-size:1.27rem;line-height:1.25;margin:8px 0 5px}.metarow{display:flex;align-items:center;justify-content:space-between;gap:8px}.kicker{font-size:.73rem;font-weight:800;letter-spacing:.075em;text-transform:uppercase;color:var(--green)}.fav{border:1px solid var(--line);border-radius:10px;min-height:44px;min-width:44px;background:transparent;color:var(--green);font-size:1.35rem}.fav[aria-pressed=true]{background:#f5e5bf;color:#755514}.tags{display:flex;gap:5px;flex-wrap:wrap;margin:6px 0 10px}.tag{font-size:.75rem;background:#eef1e9;border-radius:5px;padding:3px 7px;color:#41564b}.materials{font-size:.88rem;color:var(--muted);margin:0}.activity ol{padding-left:22px;margin:12px 0}.activity li{margin:5px 0;padding-left:2px}.adapt{font-size:.89rem;background:#edf3ed;border-left:3px solid #8eac9c;padding:11px;border-radius:0 8px 8px 0;margin-top:auto}.empty{padding:25px;background:var(--paper);border:1px dashed var(--line);border-radius:15px;grid-column:1/-1}.visitguide{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.visitguide div{background:#f0f2e9;padding:14px;border-radius:12px}.visitguide strong{display:block;margin-bottom:6px}.visitguide p{font-size:.9rem;margin:0}.footer{font-size:.86rem;color:var(--muted);border-top:1px solid var(--line);padding:22px 0 36px;margin-top:32px}.footer p{max-width:930px}.footer .actions{margin-top:12px}.hidden,[hidden]{display:none!important}.status{font-size:.86rem;color:var(--muted)}.skip{position:absolute;left:-1000px}.skip:focus{left:20px;top:5px;z-index:5;background:white;padding:10px}.top .linkbtn{font-size:.85rem}.filtergrid .field{min-width:0}#toast{min-height:20px;margin:5px 0;color:var(--green)}@media(max-width:720px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.results{grid-template-columns:1fr}.filtergrid{grid-template-columns:1fr 1fr}.field:first-child{grid-column:1/-1}.hero{padding:27px 21px}.wrap{padding:0 15px}.visitguide{grid-template-columns:1fr}.top{align-items:flex-start}.top nav{justify-content:flex-end}.category{min-height:128px;padding:14px}.category:hover,.category[aria-pressed=true]{padding:13px}.section{margin:24px 0}}@media(max-width:360px){.grid{grid-template-columns:1fr}.top{flex-wrap:wrap}.filtergrid{grid-template-columns:1fr}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}@media print{body{background:white;font-size:11pt}.wrap{max-width:none;padding:0}.top,.hero,.browse,.needs,.filters,.resultshead .actions,.fav,.footer .actions,#toast,.visitguide{display:none!important}.results{display:block}.activity{box-shadow:none;margin:0 0 12px;border:1px solid #999}.section{margin:10px 0}.footer{padding:8px 0;margin:8px 0}.adapt{background:white;border:1px solid #999}.tag{background:white;border:1px solid #bbb}}
+</style></head><body><a class="skip" href="#activity-results">Skip to activities</a><div class="wrap"><header class="top"><div class="brand">The Playground Series<br><span style="font-weight:500;letter-spacing:.05em;color:var(--muted)">Family edition · v1.0</span></div><nav aria-label="Quick navigation"><button class="linkbtn" id="show-all">All activities</button><button class="linkbtn" id="show-faves">♡ Favourites <span id="fav-count">0</span></button></nav></header><main><section class="hero"><div class="eyebrow">For youth, families & caregivers</div><h1>Family Playground</h1><p><strong>Less pressure. More connection.</strong><br>Find small, playful ways to spend time together, make home visits easier, and reconnect at your own pace. Built with teens and different ways of participating in mind.</p><div class="actions"><button class="btn" id="surprise-top">Surprise us</button><button class="btn secondary" id="visit-top">Plan a home visit</button></div></section>
+<section class="section needs" aria-labelledby="need-heading"><h2 id="need-heading">What do we need right now?</h2><p class="sub">Start wherever your family is today. No one has to explain or share anything personal.</p><div id="needs" class="needgrid"></div></section>
+<section class="section browse"><h2>Explore the playground</h2><p class="sub">Nine ways to connect. Choose something that feels doable.</p><div id="categories" class="grid"></div></section>
+<section class="section" id="visit-guide" hidden><div class="panel"><h2>Home visits: connection before expectations</h2><p class="sub">Use your agreed visit plan and follow your care team's instructions. These ideas are optional, not another assignment.</p><div class="visitguide"><div><strong>Before</strong><p>Share the plan, known changes and optional activities. Ask about practical comforts without demanding answers.</p></div><div><strong>During</strong><p>Allow time to settle. Offer quiet company, space or a small shared activity. Avoid making the visit a progress test.</p></div><div><strong>After</strong><p>Offer a predictable goodbye. Invite feedback only when ready. Share care or safety concerns through the agreed process.</p></div></div><p class="note"><strong>Try saying:</strong> “I'm glad you're here. We can do something together, hang out separately, or just take it easy.”</p></div></section>
+<section class="section filters" aria-labelledby="filter-heading"><div class="panel"><h2 id="filter-heading">Make it work for everyone</h2><p class="sub">Select preferences, not diagnoses. All activities are optional and do not require physical contact.</p><div class="filtergrid"><label class="field">Search activities<input id="search" type="search" placeholder="e.g. quiet, drawing, island"></label><label class="field">Time available<select id="time"><option value="any">Any time</option><option value="5">5 minutes or less</option><option value="10">10 minutes or less</option><option value="15">15 minutes or less</option><option value="20">20 minutes or less</option></select></label><label class="field">Materials<select id="materials"><option value="any">Any materials</option><option value="none">No equipment</option></select></label></div><details open><summary>Comfort & accessibility preferences</summary><div class="checks"><label><input type="checkbox" id="quiet"> Low noise</label><label><input type="checkbox" id="nonverbal"> No talking required</label><label><input type="checkbox" id="seated"> Can be seated</label><label><input type="checkbox" id="indoors"> Indoor-friendly</label></div><p class="note">No forced eye contact, touch, disclosure, competition or performance. Observe, pass, take a break or do something independently. Adapt to individual abilities and preferences.</p></details><div class="filterbottom"><button class="btn" id="clear">Clear filters</button><span class="status" id="filter-status" aria-live="polite"></span></div></div></section>
+<section class="section" id="activity-results" tabindex="-1"><div class="resultshead"><div><h2 id="results-title">All activities</h2><div id="count" class="status" aria-live="polite"></div></div><div class="actions"><button class="btn primary" id="surprise">Surprise us</button><button class="btn" id="print">Print / save PDF</button></div></div><div id="toast" class="status" role="status"></div><div class="results" id="results"></div><button class="btn" id="more" style="margin:15px auto;display:flex" hidden>Show more activities</button></section></main><footer class="footer"><strong>Play, not pressure.</strong><p>This is a recreational connection resource, not a clinical assessment, treatment protocol, emergency response or substitute for an individual care or safety plan. Use age-appropriate materials and supervision. Stop if an activity causes distress, pain or conflict. Do not use repair activities where someone feels unsafe or where there is abuse, coercion or ongoing violence. Follow existing care and safety arrangements; seek appropriate professional or emergency help when needed. Nobody owes touch, disclosure, forgiveness or participation.</p><p>Favourites are stored only in this browser when available. The app does not request or transmit personal or clinical information. Do not enter identifying details in the search box. GitHub Pages may process standard hosting traffic.</p><div class="actions"><a class="linkbtn" href="https://sleavitt40-bit.github.io/Regulation-Playground/" target="_blank" rel="noopener noreferrer">Regulation Playground ↗</a><a class="linkbtn" href="https://sleavitt40-bit.github.io/Improv-Playground/" target="_blank" rel="noopener noreferrer">Improv Playground ↗</a></div><p>Family Playground · 72 built-in activities · Version 1.0</p></footer></div>
+<script>
+'use strict';const activities=[
+  {
+    "id": "laugh-1",
+    "cat": "laugh",
+    "title": "Ridiculous product pitch",
+    "minutes": 8,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Choose an ordinary object.",
+      "Invent a silly new use for it and a product name.",
+      "Take turns describing or demonstrating your invention."
+    ],
+    "adapt": "Write a slogan instead of speaking."
+  },
+  {
+    "id": "laugh-2",
+    "cat": "laugh",
+    "title": "Wrong answers only",
+    "minutes": 5,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Ask an easy fictional or everyday question.",
+      "Offer deliberately silly answers, not answers about people in the room.",
+      "Swap question makers whenever you want."
+    ],
+    "adapt": "Point to an object or write an answer."
+  },
+  {
+    "id": "laugh-3",
+    "cat": "laugh",
+    "title": "Silent movie",
+    "minutes": 10,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Choose an imaginary scene, such as a penguin making toast.",
+      "Act out a few seconds without sound.",
+      "Others can guess, watch or add a new scene."
+    ],
+    "adapt": "Use small gestures while seated or draw the scene."
+  },
+  {
+    "id": "laugh-4",
+    "cat": "laugh",
+    "title": "Very bad superpowers",
+    "minutes": 8,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Invent a superhero with an inconvenient power.",
+      "Imagine a tiny everyday problem they could solve.",
+      "Build a story together if everyone wants."
+    ],
+    "adapt": "Write a character card rather than performing."
+  },
+  {
+    "id": "laugh-5",
+    "cat": "laugh",
+    "title": "The dramatic narrator",
+    "minutes": 7,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Pick an ordinary task like folding a towel.",
+      "Describe it like a nature documentary or epic adventure.",
+      "Switch roles or enjoy listening."
+    ],
+    "adapt": "Use a normal speaking volume and let someone else narrate."
+  },
+  {
+    "id": "laugh-6",
+    "cat": "laugh",
+    "title": "Caption this",
+    "minutes": 10,
+    "flags": "QNSE",
+    "materials": "Paper and pencil, or a funny non-private photo",
+    "steps": [
+      "Find or sketch a harmless funny image.",
+      "Each person invents a caption.",
+      "Share the captions you want to share."
+    ],
+    "adapt": "Draw a caption or choose a favourite silently."
+  },
+  {
+    "id": "laugh-7",
+    "cat": "laugh",
+    "title": "Invent a holiday",
+    "minutes": 10,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Invent a ridiculous holiday such as National Left Sock Day.",
+      "Decide its traditions and imaginary snacks.",
+      "Give it a terrible official slogan."
+    ],
+    "adapt": "Write or sketch the holiday instead of presenting."
+  },
+  {
+    "id": "laugh-8",
+    "cat": "laugh",
+    "title": "Fortunately, unfortunately",
+    "minutes": 7,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Start a fictional adventure with one sentence.",
+      "Alternate adding a fortunate or unfortunate event.",
+      "Keep it silly and stop whenever the story feels finished."
+    ],
+    "adapt": "Use written turns; anyone can pass."
+  },
+  {
+    "id": "reconnect-9",
+    "cat": "reconnect",
+    "title": "Side-by-side time",
+    "minutes": 15,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Each person picks a quiet thing they enjoy.",
+      "Spend time in the same room without requiring interaction.",
+      "Finish with an optional wave or check-in."
+    ],
+    "adapt": "Separate seats and headphones are welcome."
+  },
+  {
+    "id": "reconnect-10",
+    "cat": "reconnect",
+    "title": "Teach me your thing",
+    "minutes": 15,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Ask whether someone wants to show a hobby or interest.",
+      "Listen or watch without correcting or quizzing.",
+      "Let them decide when they are finished."
+    ],
+    "adapt": "They can show an object, sketch or demonstration instead of talking."
+  },
+  {
+    "id": "reconnect-11",
+    "cat": "reconnect",
+    "title": "Choose the soundtrack",
+    "minutes": 10,
+    "flags": "SE",
+    "materials": "Music player",
+    "steps": [
+      "Each person may nominate one song.",
+      "Listen at an agreed volume or share titles only.",
+      "Notice what you like without judging tastes."
+    ],
+    "adapt": "Use headphones individually or skip listening if sound is uncomfortable."
+  },
+  {
+    "id": "reconnect-12",
+    "cat": "reconnect",
+    "title": "Tiny shared tradition",
+    "minutes": 10,
+    "flags": "S",
+    "materials": "None",
+    "steps": [
+      "Think of a small ritual that might feel nice, such as tea or a Sunday walk.",
+      "Each person offers an optional suggestion.",
+      "Choose one to try, without making it an obligation."
+    ],
+    "adapt": "Write options and choose privately or point."
+  },
+  {
+    "id": "reconnect-13",
+    "cat": "reconnect",
+    "title": "Three things in common",
+    "minutes": 8,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Pick a neutral topic such as favourite weather or fictional worlds.",
+      "Find three shared likes or interests if possible.",
+      "Celebrate differences too; there is no score."
+    ],
+    "adapt": "Use a written list rather than speaking."
+  },
+  {
+    "id": "reconnect-14",
+    "cat": "reconnect",
+    "title": "Family menu of fun",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Each person writes or draws two activities they enjoy.",
+      "Combine them into a menu with an option for alone time.",
+      "Choose one only if everyone involved agrees."
+    ],
+    "adapt": "Someone can dictate, draw or decline."
+  },
+  {
+    "id": "reconnect-15",
+    "cat": "reconnect",
+    "title": "Quiet appreciation",
+    "minutes": 5,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Write or draw a specific thing you appreciate about another person or a shared moment.",
+      "Offer it only if you want.",
+      "Receiving it does not require a response."
+    ],
+    "adapt": "Keep the note private or make appreciation about an activity instead."
+  },
+  {
+    "id": "reconnect-16",
+    "cat": "reconnect",
+    "title": "Do a tiny task together",
+    "minutes": 10,
+    "flags": "NS",
+    "materials": "None",
+    "steps": [
+      "Choose a small optional household task, such as sorting books.",
+      "Agree who does which part, including a watching role.",
+      "Stop at the agreed time, even if unfinished."
+    ],
+    "adapt": "Offer seated and independent roles; this is not a chore demand."
+  },
+  {
+    "id": "talk-17",
+    "cat": "talk",
+    "title": "Would you rather, no stakes",
+    "minutes": 7,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Offer two harmless imaginary choices, like a treehouse or underwater library.",
+      "Each person may choose either, both, neither or pass.",
+      "Ask why only if they want to explain."
+    ],
+    "adapt": "Point to a choice or use fingers one and two."
+  },
+  {
+    "id": "talk-18",
+    "cat": "talk",
+    "title": "Dream day designer",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Imagine a day with no obligations and a modest budget.",
+      "Each person suggests one part of their day.",
+      "Look for one small idea you could actually try."
+    ],
+    "adapt": "Draw the day or choose from written options."
+  },
+  {
+    "id": "talk-19",
+    "cat": "talk",
+    "title": "Invent a world",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Choose a fictional world to create together.",
+      "Decide its weather, creatures and one unusual rule.",
+      "Let each person add something or listen."
+    ],
+    "adapt": "Draw a map instead of speaking."
+  },
+  {
+    "id": "talk-20",
+    "cat": "talk",
+    "title": "Curiosity jar",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper, pencil and a container",
+    "steps": [
+      "Write neutral questions about interests, food, places or fictional things.",
+      "Put them in a container and draw one at a time.",
+      "Anyone can discard a question without explanation."
+    ],
+    "adapt": "Read silently and write or draw a response."
+  },
+  {
+    "id": "talk-21",
+    "cat": "talk",
+    "title": "Two truths about a fictional character",
+    "minutes": 8,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Invent a fictional character.",
+      "Each person adds a fact about their character.",
+      "Ask optional questions about the character rather than the person."
+    ],
+    "adapt": "Sketch or write character details."
+  },
+  {
+    "id": "talk-22",
+    "cat": "talk",
+    "title": "What would you invent?",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Imagine something that makes everyday life easier or more fun.",
+      "Take turns describing an invention if you want.",
+      "Combine ideas into a shared imaginary design."
+    ],
+    "adapt": "Draw a prototype or show it with objects."
+  },
+  {
+    "id": "talk-23",
+    "cat": "talk",
+    "title": "Pick a topic",
+    "minutes": 5,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Offer three neutral topics, such as animals, games or food.",
+      "Let each person choose a topic or pass.",
+      "Spend a few minutes talking or listening, without follow-up pressure."
+    ],
+    "adapt": "Use topic cards or write instead."
+  },
+  {
+    "id": "talk-24",
+    "cat": "talk",
+    "title": "The imaginary interview",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Choose an imaginary guest, such as a space explorer or talking cat.",
+      "Ask questions about their imaginary life.",
+      "Someone answers in character or invents written answers."
+    ],
+    "adapt": "Skip acting and make a comic interview instead."
+  },
+  {
+    "id": "challenge-25",
+    "cat": "challenge",
+    "title": "Stranded on an island",
+    "minutes": 15,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Imagine your group is on a fictional island with a safe shelter.",
+      "Each person chooses one imaginary useful item.",
+      "Work together to plan a comfortable day; there is no winning answer."
+    ],
+    "adapt": "Write choices or draw a map. Change the theme if survival stories feel uncomfortable."
+  },
+  {
+    "id": "challenge-26",
+    "cat": "challenge",
+    "title": "Paper tower team",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper, optional tape",
+    "steps": [
+      "Agree on a table or floor workspace.",
+      "Build one free-standing tower together from paper.",
+      "Try one change and see what happens; no contest needed."
+    ],
+    "adapt": "Fold, plan, observe or hand over materials instead of building."
+  },
+  {
+    "id": "challenge-27",
+    "cat": "challenge",
+    "title": "Design a tiny town",
+    "minutes": 15,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Draw an imaginary town outline.",
+      "Add places each person would enjoy, including quiet spaces.",
+      "Connect the places with paths or routes."
+    ],
+    "adapt": "Draw separately and combine designs only if desired."
+  },
+  {
+    "id": "challenge-28",
+    "cat": "challenge",
+    "title": "The impossible picnic",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Imagine a picnic somewhere unusual, like the Moon.",
+      "Choose five imaginary supplies together.",
+      "Invent a way to solve one silly problem."
+    ],
+    "adapt": "Write or point to proposed supplies."
+  },
+  {
+    "id": "challenge-29",
+    "cat": "challenge",
+    "title": "Puzzle partnership",
+    "minutes": 15,
+    "flags": "QNSE",
+    "materials": "Jigsaw puzzle or age-appropriate puzzle",
+    "steps": [
+      "Choose a puzzle everyone can access.",
+      "Pick roles such as sorting, finding pieces or watching.",
+      "Work at your own pace without a time target."
+    ],
+    "adapt": "Do separate sections or stop early."
+  },
+  {
+    "id": "challenge-30",
+    "cat": "challenge",
+    "title": "One-room redesign",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Imagine a room designed for everyone's comfort.",
+      "Each person adds a preferred feature, including space to be alone.",
+      "Sketch the result without having to agree on every detail."
+    ],
+    "adapt": "Use symbols, separate sketches or a written list."
+  },
+  {
+    "id": "challenge-31",
+    "cat": "challenge",
+    "title": "Build a bridge",
+    "minutes": 15,
+    "flags": "QNSE",
+    "materials": "Paper, cardboard, tape",
+    "steps": [
+      "Place two stable objects a short distance apart on a table.",
+      "Build a small model bridge together.",
+      "Test it with a light object, then revise if interested."
+    ],
+    "adapt": "Take a planning or observing role; avoid sharp tools."
+  },
+  {
+    "id": "challenge-32",
+    "cat": "challenge",
+    "title": "Mystery object team",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Think of an ordinary object without naming it.",
+      "Give clues while others make optional guesses.",
+      "Swap clue giver or reveal the answer whenever you like."
+    ],
+    "adapt": "Write clues or offer choices instead of speaking."
+  },
+  {
+    "id": "regulate-33",
+    "cat": "regulate",
+    "title": "Choose your own pace",
+    "minutes": 8,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Offer a choice of sitting, standing, gentle movement or alone time.",
+      "Spend a few minutes doing your own choice near each other.",
+      "Check whether anyone wants to continue or change."
+    ],
+    "adapt": "No synchronizing, explaining or stillness required."
+  },
+  {
+    "id": "regulate-34",
+    "cat": "regulate",
+    "title": "Slow noticing",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Look around from a comfortable position.",
+      "Silently notice one colour, shape or pleasant neutral detail.",
+      "Stop or switch focus whenever you like."
+    ],
+    "adapt": "Notice something familiar; skip any sense that feels uncomfortable."
+  },
+  {
+    "id": "regulate-35",
+    "cat": "regulate",
+    "title": "Parallel stretch",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Choose a comfortable seated or standing position.",
+      "Each person does gentle movements within their own comfortable range.",
+      "Stop immediately if anything hurts or feels wrong."
+    ],
+    "adapt": "Watching or staying still is an equal option."
+  },
+  {
+    "id": "regulate-36",
+    "cat": "regulate",
+    "title": "Quiet drink break",
+    "minutes": 10,
+    "flags": "QNSE",
+    "materials": "Preferred drink",
+    "steps": [
+      "Choose a familiar drink if appropriate to dietary needs.",
+      "Sit together or separately in a comfortable place.",
+      "Keep conversation optional and enjoy the break."
+    ],
+    "adapt": "Use your own cup and choose a quiet or separate spot."
+  },
+  {
+    "id": "regulate-37",
+    "cat": "regulate",
+    "title": "Fidget and listen",
+    "minutes": 8,
+    "flags": "QNSE",
+    "materials": "Safe preferred fidget or craft item",
+    "steps": [
+      "Choose a familiar object to handle if you want.",
+      "Spend a few minutes together while doing your own thing.",
+      "Put it away or continue at your own pace."
+    ],
+    "adapt": "No fidget is required; avoid unfamiliar textures."
+  },
+  {
+    "id": "regulate-38",
+    "cat": "regulate",
+    "title": "Sound choice",
+    "minutes": 8,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Each person selects silence, headphones or a mutually agreed quiet sound.",
+      "Set up separate spaces if preferences differ.",
+      "Try it briefly and change it if needed."
+    ],
+    "adapt": "No shared sound is required."
+  },
+  {
+    "id": "regulate-39",
+    "cat": "regulate",
+    "title": "Gentle hand movement",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Rest your hands comfortably.",
+      "Try opening and closing them slowly or another comfortable motion.",
+      "Pause when you wish and notice whether it feels useful."
+    ],
+    "adapt": "Skip movement entirely or use a preferred safe movement."
+  },
+  {
+    "id": "regulate-40",
+    "cat": "regulate",
+    "title": "The comfort station",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Optional familiar blanket, chair or fidget",
+    "steps": [
+      "Each person chooses a place and optional comfort item.",
+      "Agree on a way to indicate whether they want company or space.",
+      "Use the area without needing to explain feelings."
+    ],
+    "adapt": "Avoid shared touch, scents and unwanted sensory input."
+  },
+  {
+    "id": "outside-41",
+    "cat": "outside",
+    "title": "Colour walk",
+    "minutes": 15,
+    "flags": "QNO",
+    "materials": "None",
+    "steps": [
+      "Choose a safe, familiar route or accessible outdoor spot.",
+      "Look for one colour each or simply enjoy the surroundings.",
+      "Return at the agreed time or earlier."
+    ],
+    "adapt": "Do it seated outdoors or through a window."
+  },
+  {
+    "id": "outside-42",
+    "cat": "outside",
+    "title": "Tiny nature gallery",
+    "minutes": 12,
+    "flags": "QNO",
+    "materials": "None",
+    "steps": [
+      "Find safe things to look at outdoors without collecting them.",
+      "Choose three interesting shapes or patterns.",
+      "Share observations only if you want."
+    ],
+    "adapt": "Stay in one accessible spot; no need to touch anything."
+  },
+  {
+    "id": "outside-43",
+    "cat": "outside",
+    "title": "Cloud inventors",
+    "minutes": 10,
+    "flags": "QNSO",
+    "materials": "None",
+    "steps": [
+      "Find a comfortable shaded outdoor spot.",
+      "Look for clouds or imagine shapes in the sky.",
+      "Invent optional names for what you notice."
+    ],
+    "adapt": "Avoid looking toward the sun; use trees or indoor pictures instead."
+  },
+  {
+    "id": "outside-44",
+    "cat": "outside",
+    "title": "Neighbourhood bingo",
+    "minutes": 20,
+    "flags": "QNOE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Make a short list of things to spot, such as a red door or a tree.",
+      "Take a safe agreed route together.",
+      "Tick off what you notice without a race."
+    ],
+    "adapt": "Use a window or stationary spot instead of walking."
+  },
+  {
+    "id": "outside-45",
+    "cat": "outside",
+    "title": "Walk and choose",
+    "minutes": 15,
+    "flags": "QNO",
+    "materials": "None",
+    "steps": [
+      "Agree on a safe route and turnaround point.",
+      "Let each person choose their walking pace within safe supervision needs.",
+      "Return together or follow an agreed alternative plan."
+    ],
+    "adapt": "Choose an accessible path or sit outdoors instead."
+  },
+  {
+    "id": "outside-46",
+    "cat": "outside",
+    "title": "Outdoor sketch stop",
+    "minutes": 15,
+    "flags": "QNSOE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Pick a safe place to sit.",
+      "Sketch an object, landscape or invented creature.",
+      "Share only if you want."
+    ],
+    "adapt": "Draw from memory, use a photo or simply observe."
+  },
+  {
+    "id": "outside-47",
+    "cat": "outside",
+    "title": "Shadow shapes",
+    "minutes": 10,
+    "flags": "QNO",
+    "materials": "None",
+    "steps": [
+      "Find shadows on a safe surface.",
+      "Make or spot interesting shapes without touching others.",
+      "Invent a title for each shape if you wish."
+    ],
+    "adapt": "Observe existing shadows from a seated place."
+  },
+  {
+    "id": "outside-48",
+    "cat": "outside",
+    "title": "Small outdoor mission",
+    "minutes": 15,
+    "flags": "QNO",
+    "materials": "None",
+    "steps": [
+      "Choose a harmless mission, such as spotting five different leaf shapes.",
+      "Explore a safe area at a comfortable pace.",
+      "Finish when everyone is ready or at the agreed time."
+    ],
+    "adapt": "Choose one item from a stationary location; collecting is not required."
+  },
+  {
+    "id": "repair-49",
+    "cat": "repair",
+    "title": "The no-pressure restart",
+    "minutes": 5,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Only try this when everyone is safe and willing.",
+      "Offer a neutral restart, such as sitting nearby or getting a drink.",
+      "Accept no, later or space without asking for an explanation."
+    ],
+    "adapt": "Use a text or written offer if conversation is hard."
+  },
+  {
+    "id": "repair-50",
+    "cat": "repair",
+    "title": "Space with a return option",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Agree that taking space is allowed when safe.",
+      "Offer a realistic check-in time or way to reconnect, without demanding a reply.",
+      "Respect the agreed plan and existing safety arrangements."
+    ],
+    "adapt": "A written time or simple signal can replace talking."
+  },
+  {
+    "id": "repair-51",
+    "cat": "repair",
+    "title": "Choose a neutral activity",
+    "minutes": 10,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "When both people are ready, offer two neutral activities or neither.",
+      "Choose one together only if everyone involved agrees.",
+      "Leave the difficult topic for a calmer agreed time."
+    ],
+    "adapt": "Parallel activities or separate spaces are valid choices."
+  },
+  {
+    "id": "repair-52",
+    "cat": "repair",
+    "title": "Own one small thing",
+    "minutes": 5,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "If you caused hurt and it is safe to talk, name your own specific action without blaming anyone.",
+      "Offer a brief apology without excuses or a request for forgiveness.",
+      "Let the other person choose whether to respond."
+    ],
+    "adapt": "Write an apology only if it is welcome; do not ask for one in return."
+  },
+  {
+    "id": "repair-53",
+    "cat": "repair",
+    "title": "What would help now?",
+    "minutes": 5,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Offer choices such as space, quiet company, practical help or something else.",
+      "Let the other person choose, decline or decide later.",
+      "Follow through on the agreed choice where safe."
+    ],
+    "adapt": "Use written options, gestures or a previously agreed signal."
+  },
+  {
+    "id": "repair-54",
+    "cat": "repair",
+    "title": "Start over with something ordinary",
+    "minutes": 8,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Offer an ordinary shared activity, such as looking at a funny picture.",
+      "Make clear that joining does not mean the disagreement is resolved.",
+      "Keep it brief and stop if tension rises."
+    ],
+    "adapt": "Separate activities nearby are fine."
+  },
+  {
+    "id": "repair-55",
+    "cat": "repair",
+    "title": "Make a better plan",
+    "minutes": 10,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "When calm and willing, choose one small practical issue to discuss.",
+      "Invite each person's preferred change without interruption.",
+      "Agree on a small trial or leave it unresolved for now."
+    ],
+    "adapt": "Write suggestions separately; seek professional support for recurring unsafe conflict."
+  },
+  {
+    "id": "repair-56",
+    "cat": "repair",
+    "title": "Respect the no",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "If a person declines connection, acknowledge their answer simply.",
+      "Give appropriate space while maintaining agreed supervision or safety needs.",
+      "Offer a future opportunity without repeating the request."
+    ],
+    "adapt": "A nod, text or quiet action can acknowledge a boundary."
+  },
+  {
+    "id": "visit-57",
+    "cat": "visit",
+    "title": "Before: choose one thing",
+    "minutes": 5,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Before the visit, offer two or three optional activities.",
+      "Let the youth choose one, suggest another or choose none.",
+      "Treat the choice as flexible rather than a promise."
+    ],
+    "adapt": "Send a short written menu before the visit if helpful."
+  },
+  {
+    "id": "visit-58",
+    "cat": "visit",
+    "title": "Before: make a predictable plan",
+    "minutes": 10,
+    "flags": "QNSE",
+    "materials": "Paper or phone notes",
+    "steps": [
+      "Review the visit plan agreed with the care team.",
+      "Write down key times, travel, breaks and known changes.",
+      "Identify what is flexible and how changes will be communicated."
+    ],
+    "adapt": "Keep the plan visible and use simple words or icons."
+  },
+  {
+    "id": "visit-59",
+    "cat": "visit",
+    "title": "Before: comfort check",
+    "minutes": 5,
+    "flags": "QS",
+    "materials": "None",
+    "steps": [
+      "Ask what would make the visit feel more comfortable.",
+      "Offer practical options like a quiet place, familiar food if appropriate or a preferred activity.",
+      "Accept uncertainty or no answer and follow the agreed care plan."
+    ],
+    "adapt": "Use a written menu rather than asking multiple questions."
+  },
+  {
+    "id": "visit-60",
+    "cat": "visit",
+    "title": "Arrival: easy landing",
+    "minutes": 10,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Offer a calm welcome without requiring hugs or a conversation.",
+      "Give time to settle into an agreed safe space.",
+      "Ask whether they want company, a neutral activity or time alone."
+    ],
+    "adapt": "Avoid surprise visitors, loud welcomes or forced eye contact."
+  },
+  {
+    "id": "visit-61",
+    "cat": "visit",
+    "title": "During: choose the next hour",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Offer a few realistic ways to spend the next part of the visit.",
+      "Include rest or independent activity as an option.",
+      "Agree on the next check-in and communicate changes."
+    ],
+    "adapt": "Show a short written list and allow processing time."
+  },
+  {
+    "id": "visit-62",
+    "cat": "visit",
+    "title": "During: ordinary family moment",
+    "minutes": 15,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Offer a familiar everyday activity that is not about treatment.",
+      "Choose whether to do it together, side by side or separately.",
+      "Keep questions about treatment optional and respect the visit plan."
+    ],
+    "adapt": "A shared show, quiet craft or sitting nearby can count as connection."
+  },
+  {
+    "id": "visit-63",
+    "cat": "visit",
+    "title": "Leaving: gentle countdown",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "Use the agreed departure time and offer a simple advance reminder.",
+      "Allow time to gather belongings and transition.",
+      "Choose a goodbye that everyone is comfortable with."
+    ],
+    "adapt": "Use a written reminder and make physical contact optional."
+  },
+  {
+    "id": "visit-64",
+    "cat": "visit",
+    "title": "After: one thing to keep",
+    "minutes": 5,
+    "flags": "QNS",
+    "materials": "None",
+    "steps": [
+      "When ready, invite an optional reflection on one thing that felt useful or enjoyable.",
+      "Offer space to share a change for next time without demanding a review.",
+      "Pass important safety or care concerns through the established care team process."
+    ],
+    "adapt": "Use a note, a simple choice or no reflection at all."
+  },
+  {
+    "id": "create-65",
+    "cat": "create",
+    "title": "One-line doodle",
+    "minutes": 10,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Start with one simple line or shape.",
+      "Each person turns their own line into something unexpected.",
+      "Share drawings only if you want."
+    ],
+    "adapt": "Use separate pages, preferred tools or simply watch."
+  },
+  {
+    "id": "create-66",
+    "cat": "create",
+    "title": "Collaborative creature",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Choose a fictional creature theme.",
+      "Each person draws or describes one feature on separate paper or a shared page.",
+      "Combine features into an imaginary creature."
+    ],
+    "adapt": "Use separate drawings rather than passing materials."
+  },
+  {
+    "id": "create-67",
+    "cat": "create",
+    "title": "Colour palette swap",
+    "minutes": 10,
+    "flags": "QNSE",
+    "materials": "Paper and preferred colouring supplies",
+    "steps": [
+      "Choose three colours each.",
+      "Make a small pattern or picture using your choices.",
+      "Swap palettes only if both people want to."
+    ],
+    "adapt": "Use any preferred medium or stick to one colour."
+  },
+  {
+    "id": "create-68",
+    "cat": "create",
+    "title": "Family comic strip",
+    "minutes": 15,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Choose a fictional character or harmless everyday event.",
+      "Draw three simple panels, together or separately.",
+      "Add captions if you want and enjoy the result without judging skill."
+    ],
+    "adapt": "Stick figures and wordless comics are welcome."
+  },
+  {
+    "id": "create-69",
+    "cat": "create",
+    "title": "Invent a logo",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Choose an imaginary club, café or spaceship crew.",
+      "Design a symbol for it.",
+      "Combine elements or keep everyone's individual versions."
+    ],
+    "adapt": "Use shapes, written ideas or colour blocks."
+  },
+  {
+    "id": "create-70",
+    "cat": "create",
+    "title": "Make a tiny zine",
+    "minutes": 20,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Fold or arrange paper into small pages.",
+      "Choose a topic such as pets, games or favourite things.",
+      "Each person contributes a page only if interested."
+    ],
+    "adapt": "Make individual pages or use a single sheet; no sharing required."
+  },
+  {
+    "id": "create-71",
+    "cat": "create",
+    "title": "Pattern playground",
+    "minutes": 10,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Choose a repeating mark, line or shape.",
+      "Make a pattern at your own pace.",
+      "Change the pattern or stop when you wish."
+    ],
+    "adapt": "Use familiar supplies and avoid comparing results."
+  },
+  {
+    "id": "create-72",
+    "cat": "create",
+    "title": "Invent a postcard",
+    "minutes": 12,
+    "flags": "QNSE",
+    "materials": "Paper and pencil",
+    "steps": [
+      "Imagine a place you would like to visit, real or fictional.",
+      "Design a postcard from that place.",
+      "Add an optional short message to an imaginary recipient."
+    ],
+    "adapt": "Use symbols, drawings or writing; no real address needed."
+  }
+];const categories=[["laugh", "Laugh together", "Find the ridiculous in ordinary life.", "😄", "coral"], ["reconnect", "Reconnect", "Be together without having to talk about everything.", "♡", "rose"], ["talk", "Conversation starters", "Interesting questions, not an interrogation.", "💬", "blue"], ["challenge", "Family challenges", "Solve something together, not against each other.", "🧩", "amber"], ["regulate", "Regulate together", "Make room for different energy levels.", "🌿", "green"], ["outside", "Get outside", "Fresh air, discovery and low-pressure movement.", "🌤", "green"], ["repair", "Repair & reset", "Small steps toward reconnecting after tension.", "↻", "rose"], ["visit", "Home visits", "Ease the transition before, during and after visits.", "⌂", "blue"], ["create", "Create together", "Make something without needing to be good at it.", "✎", "purple"]];const needs=[['We want to laugh',['laugh']],['Things feel awkward',['reconnect','create']],['Everyone is doing their own thing',['reconnect','challenge']],['We want something to talk about',['talk']],['We have different energy levels',['regulate','reconnect']],['We want to get moving',['outside']],['We had an argument',['repair']],['A home visit is coming up',['visit']],['We want to make something',['create']]];const byId=id=>document.getElementById(id);let state={category:null,need:null,favesOnly:false,random:null,limit:12};let saved=[];try{const stored=JSON.parse(localStorage.getItem('family-playground-favourites-v1')||'[]');if(Array.isArray(stored))saved=stored.filter(x=>activities.some(a=>a.id===x))}catch(e){}let favourites=new Set(saved);const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const catName=id=>categories.find(c=>c[0]===id)[1];const checks=['quiet','nonverbal','seated','indoors'];function getFiltered(){let term=byId('search').value.trim().toLowerCase();let time=byId('time').value;return activities.filter(a=>{if(state.category&&a.cat!==state.category)return false;if(state.need!==null&&!needs[state.need][1].includes(a.cat))return false;if(state.favesOnly&&!favourites.has(a.id))return false;if(time!=='any'&&a.minutes>Number(time))return false;if(byId('materials').value==='none'&&a.flags.includes('E'))return false;if(byId('quiet').checked&&!a.flags.includes('Q'))return false;if(byId('nonverbal').checked&&!a.flags.includes('N'))return false;if(byId('seated').checked&&!a.flags.includes('S'))return false;if(byId('indoors').checked&&a.flags.includes('O'))return false;if(term&&!(`${a.title} ${catName(a.cat)} ${a.materials} ${a.steps.join(' ')} ${a.adapt}`.toLowerCase().includes(term)))return false;return true})}function renderControls(){byId('categories').innerHTML=categories.map(([id,name,desc,emoji,color])=>`<button class="category" data-cat="${id}" aria-pressed="${state.category===id}"><span class="emoji ${color}" aria-hidden="true">${emoji}</span><strong>${esc(name)}</strong><small>${esc(desc)}</small></button>`).join('');byId('needs').innerHTML=needs.map(([label],i)=>`<button class="need" data-need="${i}" aria-pressed="${state.need===i}">${esc(label)}</button>`).join('');byId('fav-count').textContent=favourites.size;byId('show-faves').setAttribute('aria-pressed',state.favesOnly);byId('visit-guide').hidden=!(state.category==='visit'||state.need===7)}function card(a){let tags=[`${a.minutes} min`,a.flags.includes('E')?'Materials needed':'No equipment',a.flags.includes('Q')?'Low noise':null,a.flags.includes('N')?'No talking required':null,a.flags.includes('S')?'Seated option':null,a.flags.includes('O')?'Outdoor activity':null].filter(Boolean);return `<article class="activity"><div class="metarow"><span class="kicker">${esc(catName(a.cat))}</span><button class="fav" data-fav="${a.id}" aria-label="${favourites.has(a.id)?'Remove from':'Add to'} favourites: ${esc(a.title)}" aria-pressed="${favourites.has(a.id)}">${favourites.has(a.id)?'♥':'♡'}</button></div><h3>${esc(a.title)}</h3><div class="tags">${tags.map(t=>`<span class="tag">${esc(t)}</span>`).join('')}</div><p class="materials"><strong>What you need:</strong> ${esc(a.materials)}</p><ol>${a.steps.map(s=>`<li>${esc(s)}</li>`).join('')}</ol><div class="adapt"><strong>Make it yours:</strong> ${esc(a.adapt)}</div></article>`}function render(){renderControls();let all=getFiltered();if(state.random&&!all.some(a=>a.id===state.random))state.random=null;let shown=state.random?all.filter(a=>a.id===state.random):all.slice(0,state.limit);byId('results-title').textContent=state.random?'Your surprise activity':state.favesOnly?'Your favourites':state.category?catName(state.category):state.need!==null?needs[state.need][0]:'All activities';byId('count').textContent=state.random?`1 selected from ${all.length} matching activities`:`${all.length} matching ${all.length===1?'activity':'activities'}`;byId('filter-status').textContent=`${all.length} matches`;byId('results').innerHTML=shown.length?shown.map(card).join(''):`<div class="empty"><strong>${state.favesOnly?'No matching favourites yet.':'No activities match these preferences.'}</strong><p>${state.favesOnly?'Tap the heart on any activity to save it. You can also clear filters.':'Try giving yourself more time or relaxing one preference. No need to compromise anyone’s comfort.'}</p><button class="btn" id="empty-reset">${state.favesOnly?'Browse all activities':'Clear filters'}</button></div>`;byId('more').hidden=!!state.random||all.length<=state.limit;byId('surprise').disabled=all.length===0;byId('print').disabled=shown.length===0}function goResults(){byId('activity-results').focus({preventScroll:true});byId('activity-results').scrollIntoView({block:'start',behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'})}function update(){state.random=null;state.limit=12;byId('toast').textContent='';render()}function clearInputs(){byId('search').value='';byId('time').value='any';byId('materials').value='any';checks.forEach(k=>byId(k).checked=false)}function allActivities(){state.category=null;state.need=null;state.favesOnly=false;update();goResults()}function selectCategory(id){state.category=state.category===id?null:id;state.need=null;state.favesOnly=false;update();if(id==='visit'&&state.category==='visit'){byId('visit-guide').scrollIntoView({block:'start',behavior:'smooth'})}else goResults()}function surprise(){let options=getFiltered();if(!options.length){byId('toast').textContent='No matching activities. Try changing the filters.';goResults();return}let other=options.filter(a=>a.id!==state.random);if(other.length)options=other;state.random=options[Math.floor(Math.random()*options.length)].id;byId('toast').textContent='Not your thing? Tap Surprise us again.';render();goResults()}byId('categories').addEventListener('click',e=>{let b=e.target.closest('[data-cat]');if(b)selectCategory(b.dataset.cat)});byId('needs').addEventListener('click',e=>{let b=e.target.closest('[data-need]');if(!b)return;let n=Number(b.dataset.need);state.need=state.need===n?null:n;state.category=null;state.favesOnly=false;update();if(n===7&&state.need===7)byId('visit-guide').scrollIntoView({block:'start',behavior:'smooth'});else goResults()});byId('visit-top').addEventListener('click',()=>{state.category='visit';state.need=null;state.favesOnly=false;clearInputs();update();byId('visit-guide').scrollIntoView({block:'start',behavior:'smooth'})});byId('show-all').addEventListener('click',allActivities);byId('show-faves').addEventListener('click',()=>{state.favesOnly=!state.favesOnly;state.category=null;state.need=null;clearInputs();update();goResults()});byId('surprise').addEventListener('click',surprise);byId('surprise-top').addEventListener('click',surprise);byId('clear').addEventListener('click',()=>{clearInputs();update()});byId('search').addEventListener('input',update);['time','materials',...checks].forEach(id=>byId(id).addEventListener('change',update));byId('more').addEventListener('click',()=>{state.limit+=12;render()});byId('print').addEventListener('click',()=>window.print());byId('results').addEventListener('click',e=>{const b=e.target.closest('[data-fav]');if(b){let id=b.dataset.fav;if(favourites.has(id))favourites.delete(id);else favourites.add(id);let msg=favourites.has(id)?'Saved to favourites.':'Removed from favourites.';try{localStorage.setItem('family-playground-favourites-v1',JSON.stringify([...favourites]))}catch(e){msg+=' Browser storage unavailable; this change lasts only for this session.'}render();byId('toast').textContent=msg;const newBtn=byId('results').querySelector(`[data-fav="${id}"]`);if(newBtn)newBtn.focus({preventScroll:true});return}if(e.target.id==='empty-reset'){clearInputs();if(state.favesOnly)allActivities();else update()}});render();
+</script></body></html>
